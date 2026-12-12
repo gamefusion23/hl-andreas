@@ -1,4 +1,4 @@
-# HL Andreas (HalfAndreas) 0.4.7
+# HL Andreas (HalfAndreas) 0.4.8
 
 **by GameFusion**
 
@@ -59,9 +59,17 @@ a DLL into another program; check the files against the SHA-256 sums given with 
 ## What Half-Life mode is
 - **Movement from Half-Life's `pm_shared`:** 320 units/s with any weapon, Half-Life acceleration and friction, ducking,
   the long jump module, Half-Life fall damage, swimming and drowning, step smoothing and view roll.
-- **Bunny hop:** the auto bunny hop is on from the start (`O` turns it off); `I` turns on **Ultimate Bunnyhop**
-  (Half-Life 2's jump boost, made stronger: `UltimateBoost` in `hlandreas.ini`). With either on there is no fall
-  damage, and CJ rides up slopes instead of stopping; only upright walls stop him.
+- **Bunny hop:** the auto bunny hop is on from the start (`O` turns it off); `I` switches **Ultimate Bunnyhop**
+  (Half-Life 2's jump boost) through level 1, 2, 3 and off: a forward hop adds 160, 320 or 480 units/s. While
+  hopping in first person the mod moves CJ through the air itself (Half-Life's `PM_FlyMove`, 3 steps a frame), so
+  San Andreas no longer eats the speed on landings and walls; `OwnAirPhysics=0` in `hlandreas.ini` turns that off.
+  With either hop on there is no fall damage, and CJ rides up slopes instead of stopping; only upright walls stop
+  him. Holding `Shift` while hopping brakes: the speed goes down smoothly to the normal 320 units/s
+  (`BrakeFriction` in `hlandreas.ini`).
+- **Enemies like Half-Life's monsters:** in Half-Life mode the Half-Life weapons hurt people as if they had
+  Half-Life's health (armed ones 50 like a soldier, the others 20 like a scientist; headshots x 3), and enemies on
+  foot shoot at CJ like Half-Life's soldiers (10 degree cone, `skill.cfg` bullet damage). Bosses keep the mission's
+  health; Big Smoke in End of the Line takes damage as a monster with the Gargantua's 800 health.
 - **HEV suit:** armour takes 80 % of the damage, the suit's voice, Half-Life's pain sounds and red damage flash.
 - **Half-Life's weapons:** crowbar, 9mm, .357, MP5 with grenades, shotgun, crossbow, RPG, gauss, egon, hornet gun,
   hand grenades, satchels, trip mines and snarks, with their own models, sounds, damage (`skill.cfg`) and HUD.
@@ -78,7 +86,7 @@ a DLL into another program; check the files against the SHA-256 sums given with 
 | `W` `A` `S` `D` | move |
 | `Space` | jump (hold it for the bunny hop) |
 | `Ctrl` | duck (`Ctrl` + `Space` while running: long jump, once you have the module) |
-| `Shift` | walk |
+| `Shift` | walk; while bunny hopping: brake smoothly |
 | `LMB` / `RMB` | fire / alternate fire |
 | `R` | reload |
 | `1`-`5`, mouse wheel | weapon menu (`LMB` takes the chosen weapon) |
@@ -86,7 +94,7 @@ a DLL into another program; check the files against the SHA-256 sums given with 
 | `E` | use: push / pull a box |
 | `F` | flashlight |
 | `O` | auto bunny hop on / off |
-| `I` | Ultimate Bunnyhop on / off |
+| `I` | Ultimate Bunnyhop: level 1 / 2 / 3 / off |
 | `P` | speedometer |
 | `F6` / `F7` | quick save / quick load |
 | `~` | console (`thirdperson`, `firstperson`, `sv_cheats 1`, `give`, `impulse 101` ...) |
