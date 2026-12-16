@@ -1,4 +1,4 @@
-# HL Andreas (HalfAndreas) 0.4.8
+# HL Andreas (HalfAndreas) 0.5.0
 
 **by GameFusion**
 
@@ -12,8 +12,8 @@ HL Andreas is an independent fan project and is not affiliated with, endorsed by
 Rockstar Games, Take-Two Interactive, or Valve Corporation.
 All trademarks and copyrights belong to their respective owners.
 
-> **Please read first: HL Andreas is an early fan project in active development.** Many parts have not been tested in
-> the game yet, and you will run into bugs. The game can crash or close, a mission can behave oddly, the mod can clash
+> **Please read first: HL Andreas is an early fan project in active development.** You may run into
+> bugs. The game can crash or close, a mission can behave oddly, the mod can clash
 > with other San Andreas mods (CLEO, Mod Loader, ENB, widescreen / windowed-mode plugins ...), and Windows or an
 > antivirus can warn about the launcher. **Keep a copy of your saves** (Documents\GTA San Andreas User Files) before
 > you play. If something goes wrong, see [Reporting a problem](#reporting-a-problem).
@@ -68,11 +68,11 @@ a DLL into another program; check the files against the SHA-256 sums given with 
   (`BrakeFriction` in `hlandreas.ini`).
 - **Enemies like Half-Life's monsters:** in Half-Life mode the Half-Life weapons hurt people as if they had
   Half-Life's health (armed ones 50 like a soldier, the others 20 like a scientist; headshots x 3), and enemies on
-  foot shoot at CJ like Half-Life's soldiers (10 degree cone, `skill.cfg` bullet damage). Bosses keep the mission's
-  health; Big Smoke in End of the Line takes damage as a monster with the Gargantua's 800 health.
+  foot shoot at CJ like Half-Life's soldiers (10 degree cone, `skill.cfg` bullet damage).
 - **HEV suit:** armour takes 80 % of the damage, the suit's voice, Half-Life's pain sounds and red damage flash.
 - **Half-Life's weapons:** crowbar, 9mm, .357, MP5 with grenades, shotgun, crossbow, RPG, gauss, egon, hornet gun,
   hand grenades, satchels, trip mines and snarks, with their own models, sounds, damage (`skill.cfg`) and HUD.
+- **Items on the map:** while you are in Half-Life mode, San Andreas' weapon, health and armour pickups are Half-Life's.
 - **Half-Life crates:** San Andreas' wooden and cardboard boxes break like `func_breakable` and can drop Half-Life
   items; they can be pushed and pulled (`E`) like `func_pushable`.
 - **Console** (`~`): `sv_cheats 1`, `give`, `impulse 101`, `noclip`, `notarget`, `thirdperson`, `bind` and more.
@@ -95,6 +95,7 @@ a DLL into another program; check the files against the SHA-256 sums given with 
 | `F` | flashlight |
 | `O` | auto bunny hop on / off |
 | `I` | Ultimate Bunnyhop: level 1 / 2 / 3 / off |
+| `L` | classic bunny hop on / off: no help, you time every jump and strafe in the air yourself |
 | `P` | speedometer |
 | `F6` / `F7` | quick save / quick load |
 | `~` | console (`thirdperson`, `firstperson`, `sv_cheats 1`, `give`, `impulse 101` ...) |
@@ -117,7 +118,8 @@ before you post the log.
 
 ## Known limits
 - Only the PC versions 1.0 US and 1.01 EU of San Andreas. Single player only.
-- No Half-Life monsters: San Andreas' own people stay in the missions.
+- Half-Life's creatures appear only in Black Project: vortigaunts, headcrabs and the G-Man. Everywhere else San
+  Andreas' own people stay.
 - Very high bunny hop speeds can outrun San Andreas' world streaming.
 
 ## License
