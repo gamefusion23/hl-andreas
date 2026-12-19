@@ -1,6 +1,8 @@
-# HL Andreas (HalfAndreas) 0.5.0
+# HL Andreas (HalfAndreas) 0.5.1
 
 **by GameFusion**
+
+**HL Andreas Trilogy** - also as Shephard (Opposing Force) and Barney (Blue Shift): https://github.com/gamefusion23/hl-andreas/releases/tag/trilogy
 
 HL Andreas is a free, non-commercial fan-made modification for Grand Theft Auto: San Andreas.
 It gives CJ Half-Life's player mechanics: movement and bunny hopping, the HEV suit, Half-Life's weapons, HUD,
@@ -75,7 +77,7 @@ a DLL into another program; check the files against the SHA-256 sums given with 
 - **Items on the map:** while you are in Half-Life mode, San Andreas' weapon, health and armour pickups are Half-Life's.
 - **Half-Life crates:** San Andreas' wooden and cardboard boxes break like `func_breakable` and can drop Half-Life
   items; they can be pushed and pulled (`E`) like `func_pushable`.
-- **Console** (`~`): `sv_cheats 1`, `give`, `impulse 101`, `noclip`, `notarget`, `thirdperson`, `bind` and more.
+- **Console** (`~`): `sv_cheats 1`, `give`, `impulse 101`, `noclip`, `notarget`, `thirdperson`, `bind` and more. Auto-aim is off: `sv_aim 1` turns it on (kept for the next start).
 - **Saves and death like Half-Life:** `F6` quick save, `F7` quick load; after death any key loads the newest save.
 - **Speedometer** (`P`, OpenAG style).
 
