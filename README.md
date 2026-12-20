@@ -4,6 +4,8 @@
 
 **HL Andreas Trilogy** - also as Shephard (Opposing Force) and Barney (Blue Shift): https://github.com/gamefusion23/hl-andreas/releases/tag/trilogy
 
+**How to install / Как установить:** https://github.com/gamefusion23/hl-andreas/blob/main/INSTALL.md
+
 HL Andreas is a free, non-commercial fan-made modification for Grand Theft Auto: San Andreas.
 It gives CJ Half-Life's player mechanics: movement and bunny hopping, the HEV suit, Half-Life's weapons, HUD,
 console, saves and death, with Half-Life's own numbers.
