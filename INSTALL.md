@@ -14,8 +14,8 @@
 ### DOWNLOAD
 | Version | Heroes | File |
 |---|---|---|
-| [HL Andreas](https://github.com/gamefusion23/hl-andreas/releases/tag/v0.4.7) | Gordon | `HL-Andreas-0.5.1.zip` |
-| [HL Andreas Trilogy](https://github.com/gamefusion23/hl-andreas/releases/tag/trilogy) | Gordon, Shephard, Barney | `HL-Andreas-Trilogy-0.5.1.zip` |
+| [HL Andreas](https://github.com/gamefusion23/hl-andreas/releases/tag/v0.4.7) | Gordon | `HL-Andreas-0.5.2.zip` |
+| [HL Andreas Trilogy](https://github.com/gamefusion23/hl-andreas/releases/tag/trilogy) | Gordon, Shephard, Barney | `HL-Andreas-Trilogy-0.5.2.zip` |
 
 You need only one of them. The file is under **Assets** at the bottom of the page. Do not take "Source code": the mod
 is not in it.
@@ -67,8 +67,8 @@ Delete the mod's folder and `%LOCALAPPDATA%\HLAndreas`. The game folders were no
 ### СКАЧАТЬ
 | Версия | Герои | Файл |
 |---|---|---|
-| [HL Andreas](https://github.com/gamefusion23/hl-andreas/releases/tag/v0.4.7) | Гордон | `HL-Andreas-0.5.1.zip` |
-| [HL Andreas Trilogy](https://github.com/gamefusion23/hl-andreas/releases/tag/trilogy) | Гордон, Шепард, Барни | `HL-Andreas-Trilogy-0.5.1.zip` |
+| [HL Andreas](https://github.com/gamefusion23/hl-andreas/releases/tag/v0.4.7) | Гордон | `HL-Andreas-0.5.2.zip` |
+| [HL Andreas Trilogy](https://github.com/gamefusion23/hl-andreas/releases/tag/trilogy) | Гордон, Шепард, Барни | `HL-Andreas-Trilogy-0.5.2.zip` |
 
 Нужна только одна из них. Файл лежит внизу страницы, в разделе **Assets**. «Source code» не скачивайте: мода там нет.
 
